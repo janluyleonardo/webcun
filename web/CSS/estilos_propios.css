@@ -1,0 +1,16 @@
+.espacio{
+    margin-bottom: 15px;
+}
+.tables{
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 10px;
+    max-width: 90%
+}
+.iconos{
+    width:35px;
+    heigth:35px
+}
+thead{
+    font-weight:bold;
+}
